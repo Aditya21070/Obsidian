@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Obsidian.Contracts</AssemblyName>
+    <RootNamespace>Obsidian.Contracts</RootNamespace>
+    <Description>Stable plugin ABI and shared primitives for Monolith (Obsidian).</Description>
+  </PropertyGroup>
+</Project>

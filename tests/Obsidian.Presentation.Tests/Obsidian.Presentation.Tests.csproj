@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <AssemblyName>Obsidian.Presentation.Tests</AssemblyName>
+    <RootNamespace>Obsidian.Presentation.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Obsidian.Presentation\Obsidian.Presentation.csproj" />
+    <ProjectReference Include="..\..\src\Obsidian.Application\Obsidian.Application.csproj" />
+    <ProjectReference Include="..\..\src\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="NUnit" />
+    <PackageReference Include="NUnit3TestAdapter" />
+    <PackageReference Include="FluentAssertions" />
+    <PackageReference Include="NSubstitute" />
+    <PackageReference Include="bunit" />
+    <PackageReference Include="coverlet.collector" />
+  </ItemGroup>
+</Project>

@@ -1,35 +1,24 @@
 <Solution>
-  <Folder Name="/Solution Items/">
-    <File Path=".config/dotnet-tools.json" />
-    <File Path=".editorconfig" />
-    <File Path=".gitattributes" />
-    <File Path=".gitignore" />
-    <File Path="CHANGELOG.md" />
-    <File Path="CONTRIBUTING.md" />
-    <File Path="dependabot.yml" />
-    <File Path="Directory.Build.props" />
-    <File Path="Directory.Packages.props" />
-    <File Path="docs/adr/README.md" />
-    <File Path="docs/architecture.md" />
-    <File Path="docs/diagnostics.md" />
-    <File Path="docs/error-codes.md" />
-    <File Path="docs/plugin-development.md" />
-    <File Path="global.json" />
-    <File Path="LICENSE" />
-    <File Path="README.md" />
+  <Folder Name="/src/">
+    <Project Path="src/Obsidian.Contracts/Obsidian.Contracts.csproj" />
+    <Project Path="src/Obsidian.Domain/Obsidian.Domain.csproj" />
+    <Project Path="src/Obsidian.Application/Obsidian.Application.csproj" />
+    <Project Path="src/Obsidian.Infrastructure/Obsidian.Infrastructure.csproj" />
+    <Project Path="src/Obsidian.Presentation/Obsidian.Presentation.csproj" />
+    <Project Path="src/Obsidian.Host/Obsidian.Host.csproj" />
   </Folder>
-  <Folder Name="/src/" />
-  <Folder Name="/src/games/" />
-  <Folder Name="/tests/" />
-  <Folder Name="/docs/" />
-  <Folder Name="/.github/">
-    <File Path=".github/ISSUE_TEMPLATE/bug_report.yml" />
-    <File Path=".github/ISSUE_TEMPLATE/feature_request.yml" />
-    <File Path=".github/workflows/artifact-release.yml" />
-    <File Path=".github/workflows/ci.yml" />
-    <File Path=".github/workflows/scheduled-analysis.yml" />
-    <File Path="CODEOWNERS" />
-    <File Path="dependabot.yml" />
-    <File Path="PULL_REQUEST_TEMPLATE.md" />
+  <Folder Name="/src/games/">
+    <Project Path="src/games/Obsidian.Games.Snake/Obsidian.Games.Snake.csproj" />
+    <Project Path="src/games/Obsidian.Games.Tetris/Obsidian.Games.Tetris.csproj" />
+    <Project Path="src/games/Obsidian.Games.Template/Obsidian.Games.Template.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Obsidian.Contracts.Tests/Obsidian.Contracts.Tests.csproj" />
+    <Project Path="tests/Obsidian.Domain.Tests/Obsidian.Domain.Tests.csproj" />
+    <Project Path="tests/Obsidian.Application.Tests/Obsidian.Application.Tests.csproj" />
+    <Project Path="tests/Obsidian.Infrastructure.Tests/Obsidian.Infrastructure.Tests.csproj" />
+    <Project Path="tests/Obsidian.Presentation.Tests/Obsidian.Presentation.Tests.csproj" />
+    <Project Path="tests/Obsidian.Architecture.Tests/Obsidian.Architecture.Tests.csproj" />
+    <Project Path="tests/Obsidian.Integration.Tests/Obsidian.Integration.Tests.csproj" />
   </Folder>
 </Solution>

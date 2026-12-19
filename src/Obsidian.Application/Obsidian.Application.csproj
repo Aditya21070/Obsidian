@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Obsidian.Application</AssemblyName>
+    <RootNamespace>Obsidian.Application</RootNamespace>
+    <Description>Use cases, ports, and orchestration.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Obsidian.Domain\Obsidian.Domain.csproj" />
+    <ProjectReference Include="..\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+</Project>

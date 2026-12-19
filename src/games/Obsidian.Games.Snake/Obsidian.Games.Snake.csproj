@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <AssemblyName>Obsidian.Games.Snake</AssemblyName>
+    <RootNamespace>Obsidian.Games.Snake</RootNamespace>
+    <Description>Snake game plugin for Monolith.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+</Project>
