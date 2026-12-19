@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".config/dotnet-tools.json" />
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="CHANGELOG.md" />
+    <File Path="CONTRIBUTING.md" />
+    <File Path="dependabot.yml" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="docs/adr/README.md" />
+    <File Path="docs/architecture.md" />
+    <File Path="docs/diagnostics.md" />
+    <File Path="docs/error-codes.md" />
+    <File Path="docs/plugin-development.md" />
+    <File Path="global.json" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/games/" />
+  <Folder Name="/tests/" />
+  <Folder Name="/docs/" />
+  <Folder Name="/.github/">
+    <File Path=".github/ISSUE_TEMPLATE/bug_report.yml" />
+    <File Path=".github/ISSUE_TEMPLATE/feature_request.yml" />
+    <File Path=".github/workflows/artifact-release.yml" />
+    <File Path=".github/workflows/ci.yml" />
+    <File Path=".github/workflows/scheduled-analysis.yml" />
+    <File Path="CODEOWNERS" />
+    <File Path="dependabot.yml" />
+    <File Path="PULL_REQUEST_TEMPLATE.md" />
+  </Folder>
+</Solution>

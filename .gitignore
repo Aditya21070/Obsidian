@@ -1,0 +1,39 @@
+## Build
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Tt]est[Rr]esults/
+*.log
+
+## VS / IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+*.DotSettings.user
+
+## OS
+.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+## Coverage / reports
+coverage/
+*.coverage
+*.coveragexml
+
+## Local env
+.env
+.env.*
+*.local.json
+
+## Generated
+Generated/

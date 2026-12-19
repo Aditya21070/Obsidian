@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a problem in Monolith (Obsidian project)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please include diagnostics where possible.
+  - type: input
+    id: version
+    attributes:
+      label: Monolith version
+      placeholder: "v0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options:
+        - Windows
+        - Linux
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Also include what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Error code, correlation id, logs path, or exported diagnostics bundle details.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      render: shell

@@ -1,0 +1,9 @@
+# Default owners
+* Aditya21070
+
+# Stable plugin ABI (breaking-change sensitive)
+src/Obsidian.Contracts/ Aditya21070
+
+# CI/CD and repo automation
+.github/workflows/ Aditya21070
+.github/ Aditya21070
