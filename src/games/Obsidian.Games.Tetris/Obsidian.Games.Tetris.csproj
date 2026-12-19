@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <AssemblyName>Obsidian.Games.Tetris</AssemblyName>
+    <RootNamespace>Obsidian.Games.Tetris</RootNamespace>
+    <Description>Tetris game plugin for Monolith.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+</Project>

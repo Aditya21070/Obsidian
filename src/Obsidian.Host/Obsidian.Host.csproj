@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Monolith</AssemblyName>
+    <RootNamespace>Obsidian.Host</RootNamespace>
+    <Product>Monolith</Product>
+    <Description>Monolith desktop host (Obsidian development project).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Obsidian.Presentation\Obsidian.Presentation.csproj" />
+    <ProjectReference Include="..\Obsidian.Infrastructure\Obsidian.Infrastructure.csproj" />
+    <ProjectReference Include="..\Obsidian.Application\Obsidian.Application.csproj" />
+    <ProjectReference Include="..\Obsidian.Domain\Obsidian.Domain.csproj" />
+    <ProjectReference Include="..\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+</Project>

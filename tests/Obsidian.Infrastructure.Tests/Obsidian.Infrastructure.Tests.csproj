@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <AssemblyName>Obsidian.Infrastructure.Tests</AssemblyName>
+    <RootNamespace>Obsidian.Infrastructure.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Obsidian.Infrastructure\Obsidian.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Obsidian.Application\Obsidian.Application.csproj" />
+    <ProjectReference Include="..\..\src\Obsidian.Domain\Obsidian.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="NUnit" />
+    <PackageReference Include="NUnit3TestAdapter" />
+    <PackageReference Include="FluentAssertions" />
+    <PackageReference Include="NSubstitute" />
+    <PackageReference Include="coverlet.collector" />
+  </ItemGroup>
+</Project>

@@ -78,3 +78,9 @@ dotnet_diagnostic.CS1591.severity = suggestion  # missing XML docs (tune per pro
 
 # Newline / formatting
 csharp_new_line_before_open_brace = all
+
+dotnet_diagnostic.CA1716.severity = none
+dotnet_diagnostic.CA1000.severity = none
+
+[tests/**.cs]
+dotnet_diagnostic.CA1707.severity = none

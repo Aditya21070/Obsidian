@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Obsidian.Domain</AssemblyName>
+    <RootNamespace>Obsidian.Domain</RootNamespace>
+    <Description>Pure domain rules and value objects.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+</Project>

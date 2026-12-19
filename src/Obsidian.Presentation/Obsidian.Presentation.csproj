@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <AssemblyName>Obsidian.Presentation</AssemblyName>
+    <RootNamespace>Obsidian.Presentation</RootNamespace>
+    <Description>Shared Blazor UI (shell, pages, components, themes, i18n).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Obsidian.Application\Obsidian.Application.csproj" />
+    <ProjectReference Include="..\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+</Project>

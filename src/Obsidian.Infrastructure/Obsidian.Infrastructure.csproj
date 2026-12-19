@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Obsidian.Infrastructure</AssemblyName>
+    <RootNamespace>Obsidian.Infrastructure</RootNamespace>
+    <Description>Infrastructure adapters (plugin loading, storage, logging, diagnostics).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Obsidian.Application\Obsidian.Application.csproj" />
+    <ProjectReference Include="..\Obsidian.Domain\Obsidian.Domain.csproj" />
+    <ProjectReference Include="..\Obsidian.Contracts\Obsidian.Contracts.csproj" />
+  </ItemGroup>
+</Project>
