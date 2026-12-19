@@ -23,3 +23,8 @@
 *.ttf binary
 *.woff binary
 *.woff2 binary
+
+@'
+* text=auto eol=crlf
+*.sh text eol=lf
+'@ | Set-Content -Path ".gitattributes" -Encoding UTF8
